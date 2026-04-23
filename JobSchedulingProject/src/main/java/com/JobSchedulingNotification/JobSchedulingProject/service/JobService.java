@@ -2,18 +2,15 @@ package com.JobSchedulingNotification.JobSchedulingProject.service;
 
 import com.JobSchedulingNotification.JobSchedulingProject.constants.ErrorCodes;
 import com.JobSchedulingNotification.JobSchedulingProject.constants.JobStatus;
-import com.JobSchedulingNotification.JobSchedulingProject.dto.request.JobRequest;
 import com.JobSchedulingNotification.JobSchedulingProject.entity.Job;
 import com.JobSchedulingNotification.JobSchedulingProject.entity.JobExecutionHistory;
-import com.JobSchedulingNotification.JobSchedulingProject.entity.User;
 import com.JobSchedulingNotification.JobSchedulingProject.exception.AppException;
-import com.JobSchedulingNotification.JobSchedulingProject.exception.ResourceNotFoundException;
 import com.JobSchedulingNotification.JobSchedulingProject.repository.JobExecutionHistoryRepository;
 import com.JobSchedulingNotification.JobSchedulingProject.repository.JobRepository;
 import com.JobSchedulingNotification.JobSchedulingProject.util.CronUtils;
-import jakarta.servlet.http.HttpServletRequest;
-import lombok.AllArgsConstructor;
+
 import lombok.RequiredArgsConstructor;
+
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;
@@ -27,8 +24,6 @@ public class JobService {
     private final CronUtils cronUtils;
     private final JobExecutionHistoryRepository jobExecutionHistoryRepository;
     public Job createJob(String name, String cronExpression, String webhookUrl) {
-
-
         Job job = new Job();
 
         job.setName(name);
@@ -40,8 +35,6 @@ public class JobService {
         job.setStatus(JobStatus.Pending);
 
         return jobRepository.save(job);
-
-       // return "Job" +name+" created Successfully ";
     }
 
     public List<Job> getAllJobs(){
@@ -55,20 +48,15 @@ public class JobService {
     }
 
     public Job getJobById(Long jobId){
-
-        return jobRepository.findById(jobId).
-                orElseThrow(()->new AppException(ErrorCodes.JOB_NOT_FOUND_CODE,ErrorCodes.JOB_NOT_FOUND_MSG + "with id"+ jobId,404));
+        return jobRepository.findById(jobId).orElseThrow(()->new AppException(ErrorCodes.JOB_NOT_FOUND_CODE,ErrorCodes.JOB_NOT_FOUND_MSG + "with id"+ jobId,404));
     }
-
 
     public void deleteJob(Long jobId){
         Job job=getJobById(jobId);
         jobRepository.delete(job);
     }
 
-
     public Job updateJobTiming(Long id, String cronExpression){
-
         Job job =getJobById(id);
 
         if(cronExpression == null || cronExpression.isEmpty()){
@@ -83,27 +71,21 @@ public class JobService {
     public Job pauseJob(Long id){
         Job job= getJobById(id);
 
-
         job.setActive(false);
 
         return jobRepository.save(job);
     }
 
     public Job resumeJob(Long id){
-
-
         Job job= getJobById(id);
         if(job.getRetryCount()< job.getMaxRetries())
             job.setActive(true);
 
-
         return jobRepository.save(job);
     }
 
-
     public List<JobExecutionHistory> getJobHistory(Long id){
-        getJobById(id);
-
+        //getJobById(id);
         List<JobExecutionHistory> jobHistory= jobExecutionHistoryRepository.findByJobId(id);
 
         if(jobHistory.isEmpty()){

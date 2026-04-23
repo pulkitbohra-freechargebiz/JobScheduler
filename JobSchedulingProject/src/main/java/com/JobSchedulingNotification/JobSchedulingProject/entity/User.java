@@ -1,7 +1,7 @@
 package com.JobSchedulingNotification.JobSchedulingProject.entity;
 
-
 import jakarta.persistence.*;
+
 import lombok.Getter;
 import lombok.Setter;
 
@@ -12,20 +12,19 @@ import java.util.UUID;
 @Getter
 @Setter
 public class User {
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
     @Column(nullable = false, unique = true, updatable = false)
-    private UUID uuid;
+    private UUID userId;
 
     @Column(nullable = false, unique = true, updatable = false)
     private String email;
+
     private String username;
 
     private  String password;
-
 
     @ManyToOne
     @JoinColumn(name = "role_id")
@@ -35,8 +34,8 @@ public class User {
 
     @PrePersist
     public void generateUuid() {
-        if (uuid == null) {
-            uuid = UUID.randomUUID();
+        if (userId == null) {
+            userId = UUID.randomUUID();
         }
     }
 }

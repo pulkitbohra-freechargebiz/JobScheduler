@@ -11,7 +11,7 @@ import java.util.UUID;
 @NoArgsConstructor
 public class LoginResponse {
     private String token;
-    private UUID uuid;
+    private UUID userID;
     private String username;
     private String email;
 }

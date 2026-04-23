@@ -1,36 +1,56 @@
-2026-03-19 11:36:44 [background-preinit] INFO  o.h.validator.internal.util.Version [REQ:] - HV000001: Hibernate Validator 8.0.1.Final
-2026-03-19 11:36:44 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 18848 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 11:36:44 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 11:36:49 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 11:36:49 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 11:36:49 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 11:36:49 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 11:36:50 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 11:36:50 [restartedMain] INFO  org.hibernate.Version [REQ:] - HHH000412: Hibernate ORM core version 6.4.4.Final
-2026-03-19 11:36:50 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 11:36:51 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Starting...
-2026-03-19 11:36:52 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@41cf1889
-2026-03-19 11:36:52 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Start completed.
-2026-03-19 11:36:54 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 11:36:57 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 11:36:57 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 14.572 seconds (process running for 16.022)
-2026-03-19 11:36:58 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:36:58 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 11:36:59 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 1 executed
-2026-03-19 11:37:00 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 11:37:00 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 11:37:00 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 2 executed
-2026-03-19 11:37:00 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 11:37:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:38:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:39:12 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-03-19 11:39:12 [http-nio-8080-exec-1] INFO  c.J.J.controller.AuthController [REQ:3049ebfb-357f-42c6-9660-3380c59c397f] - Login API called for email: null
-2026-03-19 11:39:12 [http-nio-8080-exec-1] ERROR c.J.J.controller.AuthController [REQ:3049ebfb-357f-42c6-9660-3380c59c397f] - Login failed for emaill=null
-java.lang.RuntimeException: Invalid Email
-	at com.JobSchedulingNotification.JobSchedulingProject.service.AuthService.lambda$login$1(AuthService.java:46)
-	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
-	at com.JobSchedulingNotification.JobSchedulingProject.service.AuthService.login(AuthService.java:46)
-	at com.JobSchedulingNotification.JobSchedulingProject.controller.AuthController.login(AuthController.java:44)
+2026-04-23 10:58:48 [background-preinit] INFO  o.h.validator.internal.util.Version [REQ:] - HV000001: Hibernate Validator 8.0.1.Final
+2026-04-23 10:58:48 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 15340 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
+2026-04-23 10:58:48 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
+2026-04-23 10:58:51 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-23 10:58:51 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
+2026-04-23 10:58:51 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-23 10:58:51 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
+2026-04-23 10:58:51 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-23 10:58:51 [restartedMain] INFO  org.hibernate.Version [REQ:] - HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-04-23 10:58:51 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
+2026-04-23 10:58:52 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Starting...
+2026-04-23 10:58:52 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@19c28a7e
+2026-04-23 10:58:52 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Start completed.
+2026-04-23 10:58:53 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-23 10:58:55 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-23 10:58:55 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 7.957 seconds (process running for 10.498)
+2026-04-23 10:58:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 10:58:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 10:58:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 1 executed
+2026-04-23 10:58:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 10:58:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 10:58:58 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 10:58:58 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 10:59:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:00:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:00:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 11:00:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 1 executed
+2026-04-23 11:00:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 11:00:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 11:00:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 11:00:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 11:01:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:02:34 [http-nio-8080-exec-3] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-23 11:02:34 [http-nio-8080-exec-3] INFO  c.J.J.controller.AuthController [REQ:1758973b-a0a6-402a-ae1e-4d36b194e478] - Register API called for email: user2@gmail.com
+2026-04-23 11:02:34 [http-nio-8080-exec-3] WARN  o.h.e.jdbc.spi.SqlExceptionHelper [REQ:1758973b-a0a6-402a-ae1e-4d36b194e478] - SQL Error: 1364, SQLState: HY000
+2026-04-23 11:02:34 [http-nio-8080-exec-3] ERROR o.h.e.jdbc.spi.SqlExceptionHelper [REQ:1758973b-a0a6-402a-ae1e-4d36b194e478] - Field 'uuid' doesn't have a default value
+2026-04-23 11:02:34 [http-nio-8080-exec-3] ERROR c.J.J.controller.AuthController [REQ:1758973b-a0a6-402a-ae1e-4d36b194e478] - Error while registering user: username=User1
+org.springframework.orm.jpa.JpaSystemException: could not execute statement [Field 'uuid' doesn't have a default value] [insert into user (active,email,password,role_id,user_id,username) values (?,?,?,?,?,?)]
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.convertHibernateAccessException(HibernateJpaDialect.java:341)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:241)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.translateExceptionIfPossible(AbstractEntityManagerFactoryBean.java:550)
+	at org.springframework.dao.support.ChainedPersistenceExceptionTranslator.translateExceptionIfPossible(ChainedPersistenceExceptionTranslator.java:61)
+	at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:335)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:152)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:164)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:223)
+	at jdk.proxy3/jdk.proxy3.$Proxy130.save(Unknown Source)
+	at com.JobSchedulingNotification.JobSchedulingProject.service.AuthService.register(AuthService.java:37)
+	at com.JobSchedulingNotification.JobSchedulingProject.controller.AuthController.register(AuthController.java:33)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -53,7 +73,7 @@ java.lang.RuntimeException: Invalid Email
 	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at com.JobSchedulingNotification.JobSchedulingProject.filter.RequestIdFilter.doFilterInternal(RequestIdFilter.java:26)
+	at com.JobSchedulingNotification.JobSchedulingProject.filter.RequestIdFilter.doFilterInternal(RequestIdFilter.java:23)
 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
@@ -85,56 +105,99 @@ java.lang.RuntimeException: Invalid Email
 	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
 	at java.base/java.lang.Thread.run(Thread.java:842)
-2026-03-19 11:39:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:40:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:40:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 11:41:00 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 1 executed
-2026-03-19 11:41:00 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 11:41:00 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 11:41:01 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 2 executed
-2026-03-19 11:41:01 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 11:41:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:42:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:43:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:44:54 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:44:54 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 11:44:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 2 executed
-2026-03-19 11:44:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 11:45:53 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:46:53 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:47:52 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Shutdown initiated...
-2026-03-19 11:47:52 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Shutdown completed.
-2026-03-19 11:53:42 [background-preinit] INFO  o.h.validator.internal.util.Version [REQ:] - HV000001: Hibernate Validator 8.0.1.Final
-2026-03-19 11:53:42 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 11:53:42 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 11:53:47 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 11:53:47 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 11:53:47 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 11:53:47 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 11:53:48 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 11:53:48 [restartedMain] INFO  org.hibernate.Version [REQ:] - HHH000412: Hibernate ORM core version 6.4.4.Final
-2026-03-19 11:53:48 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 11:53:49 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Starting...
-2026-03-19 11:53:49 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1b3baa41
-2026-03-19 11:53:49 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Start completed.
-2026-03-19 11:53:52 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 11:53:54 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 11:53:54 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 12.963 seconds (process running for 14.086)
-2026-03-19 11:53:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:53:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 11:53:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 1 executed
-2026-03-19 11:53:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 11:53:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 11:53:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 2 executed
-2026-03-19 11:53:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 11:54:19 [http-nio-8080-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-03-19 11:54:19 [http-nio-8080-exec-1] INFO  c.J.J.controller.AuthController [REQ:f327adbc-be34-44ae-a62d-c6ecfb68cd1d] - Login API called for email: null
-2026-03-19 11:54:19 [http-nio-8080-exec-1] ERROR c.J.J.controller.AuthController [REQ:f327adbc-be34-44ae-a62d-c6ecfb68cd1d] - Login failed for emaill=null
-java.lang.RuntimeException: Invalid Email
-	at com.JobSchedulingNotification.JobSchedulingProject.service.AuthService.lambda$login$1(AuthService.java:46)
-	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
-	at com.JobSchedulingNotification.JobSchedulingProject.service.AuthService.login(AuthService.java:46)
-	at com.JobSchedulingNotification.JobSchedulingProject.controller.AuthController.login(AuthController.java:44)
+Caused by: org.hibernate.exception.GenericJDBCException: could not execute statement [Field 'uuid' doesn't have a default value] [insert into user (active,email,password,role_id,user_id,username) values (?,?,?,?,?,?)]
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:63)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate.id.insert.GetGeneratedKeysDelegate.performInsert(GetGeneratedKeysDelegate.java:107)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorPostInsertSingleTable.execute(MutationExecutorPostInsertSingleTable.java:100)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.doStaticInserts(InsertCoordinator.java:175)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.coordinateInsert(InsertCoordinator.java:113)
+	at org.hibernate.persister.entity.AbstractEntityPersister.insert(AbstractEntityPersister.java:2868)
+	at org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:81)
+	at org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:670)
+	at org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:291)
+	at org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:272)
+	at org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:322)
+	at org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:386)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:300)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:219)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:134)
+	at org.hibernate.event.internal.DefaultPersistEventListener.entityIsTransient(DefaultPersistEventListener.java:175)
+	at org.hibernate.event.internal.DefaultPersistEventListener.persist(DefaultPersistEventListener.java:93)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:77)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:54)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.firePersist(SessionImpl.java:754)
+	at org.hibernate.internal.SessionImpl.persist(SessionImpl.java:738)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.orm.jpa.ExtendedEntityManagerCreator$ExtendedEntityManagerInvocationHandler.invoke(ExtendedEntityManagerCreator.java:364)
+	at jdk.proxy3/jdk.proxy3.$Proxy123.persist(Unknown Source)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.orm.jpa.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler.invoke(SharedEntityManagerCreator.java:319)
+	at jdk.proxy3/jdk.proxy3.$Proxy123.persist(Unknown Source)
+	at org.springframework.data.jpa.repository.support.SimpleJpaRepository.save(SimpleJpaRepository.java:618)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker$RepositoryFragmentMethodInvoker.lambda$new$0(RepositoryMethodInvoker.java:277)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:170)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)
+	at org.springframework.data.repository.core.support.RepositoryComposition$RepositoryFragments.invoke(RepositoryComposition.java:516)
+	at org.springframework.data.repository.core.support.RepositoryComposition.invoke(RepositoryComposition.java:285)
+	at org.springframework.data.repository.core.support.RepositoryFactorySupport$ImplementationMethodExecutionInterceptor.invoke(RepositoryFactorySupport.java:628)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:168)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:143)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.projection.DefaultMethodInvokingMethodInterceptor.invoke(DefaultMethodInvokingMethodInterceptor.java:70)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:392)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137)
+	... 63 common frames omitted
+Caused by: java.sql.SQLException: Field 'uuid' doesn't have a default value
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 119 common frames omitted
+2026-04-23 11:02:45 [http-nio-8080-exec-4] INFO  c.J.J.controller.AuthController [REQ:8e4963b6-1d57-4b1b-a4ed-12c21640afd1] - Register API called for email: user2@gmail.com
+2026-04-23 11:02:45 [http-nio-8080-exec-4] WARN  o.h.e.jdbc.spi.SqlExceptionHelper [REQ:8e4963b6-1d57-4b1b-a4ed-12c21640afd1] - SQL Error: 1364, SQLState: HY000
+2026-04-23 11:02:45 [http-nio-8080-exec-4] ERROR o.h.e.jdbc.spi.SqlExceptionHelper [REQ:8e4963b6-1d57-4b1b-a4ed-12c21640afd1] - Field 'uuid' doesn't have a default value
+2026-04-23 11:02:45 [http-nio-8080-exec-4] ERROR c.J.J.controller.AuthController [REQ:8e4963b6-1d57-4b1b-a4ed-12c21640afd1] - Error while registering user: username=User1
+org.springframework.orm.jpa.JpaSystemException: could not execute statement [Field 'uuid' doesn't have a default value] [insert into user (active,email,password,role_id,user_id,username) values (?,?,?,?,?,?)]
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.convertHibernateAccessException(HibernateJpaDialect.java:341)
+	at org.springframework.orm.jpa.vendor.HibernateJpaDialect.translateExceptionIfPossible(HibernateJpaDialect.java:241)
+	at org.springframework.orm.jpa.AbstractEntityManagerFactoryBean.translateExceptionIfPossible(AbstractEntityManagerFactoryBean.java:550)
+	at org.springframework.dao.support.ChainedPersistenceExceptionTranslator.translateExceptionIfPossible(ChainedPersistenceExceptionTranslator.java:61)
+	at org.springframework.dao.support.DataAccessUtils.translateIfNecessary(DataAccessUtils.java:335)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:152)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.jpa.repository.support.CrudMethodMetadataPostProcessor$CrudMethodMetadataPopulatingMethodInterceptor.invoke(CrudMethodMetadataPostProcessor.java:164)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.interceptor.ExposeInvocationInterceptor.invoke(ExposeInvocationInterceptor.java:97)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.aop.framework.JdkDynamicAopProxy.invoke(JdkDynamicAopProxy.java:223)
+	at jdk.proxy3/jdk.proxy3.$Proxy130.save(Unknown Source)
+	at com.JobSchedulingNotification.JobSchedulingProject.service.AuthService.register(AuthService.java:37)
+	at com.JobSchedulingNotification.JobSchedulingProject.controller.AuthController.register(AuthController.java:33)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -157,7 +220,7 @@ java.lang.RuntimeException: Invalid Email
 	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at com.JobSchedulingNotification.JobSchedulingProject.filter.RequestIdFilter.doFilterInternal(RequestIdFilter.java:26)
+	at com.JobSchedulingNotification.JobSchedulingProject.filter.RequestIdFilter.doFilterInternal(RequestIdFilter.java:23)
 	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
 	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
 	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
@@ -189,630 +252,257 @@ java.lang.RuntimeException: Invalid Email
 	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
 	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
 	at java.base/java.lang.Thread.run(Thread.java:842)
-2026-03-19 11:54:54 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:55:06 [http-nio-8080-exec-6] INFO  c.J.J.controller.AuthController [REQ:26b24496-16a0-4837-bbb8-cd2ece47152b] - Login API called for email: 
-2026-03-19 11:55:06 [http-nio-8080-exec-6] ERROR c.J.J.controller.AuthController [REQ:26b24496-16a0-4837-bbb8-cd2ece47152b] - Login failed for emaill=
-java.lang.RuntimeException: Invalid Email
-	at com.JobSchedulingNotification.JobSchedulingProject.service.AuthService.lambda$login$1(AuthService.java:46)
-	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
-	at com.JobSchedulingNotification.JobSchedulingProject.service.AuthService.login(AuthService.java:46)
-	at com.JobSchedulingNotification.JobSchedulingProject.controller.AuthController.login(AuthController.java:44)
+Caused by: org.hibernate.exception.GenericJDBCException: could not execute statement [Field 'uuid' doesn't have a default value] [insert into user (active,email,password,role_id,user_id,username) values (?,?,?,?,?,?)]
+	at org.hibernate.exception.internal.StandardSQLExceptionConverter.convert(StandardSQLExceptionConverter.java:63)
+	at org.hibernate.engine.jdbc.spi.SqlExceptionHelper.convert(SqlExceptionHelper.java:108)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:197)
+	at org.hibernate.id.insert.GetGeneratedKeysDelegate.performInsert(GetGeneratedKeysDelegate.java:107)
+	at org.hibernate.engine.jdbc.mutation.internal.MutationExecutorPostInsertSingleTable.execute(MutationExecutorPostInsertSingleTable.java:100)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.doStaticInserts(InsertCoordinator.java:175)
+	at org.hibernate.persister.entity.mutation.InsertCoordinator.coordinateInsert(InsertCoordinator.java:113)
+	at org.hibernate.persister.entity.AbstractEntityPersister.insert(AbstractEntityPersister.java:2868)
+	at org.hibernate.action.internal.EntityIdentityInsertAction.execute(EntityIdentityInsertAction.java:81)
+	at org.hibernate.engine.spi.ActionQueue.execute(ActionQueue.java:670)
+	at org.hibernate.engine.spi.ActionQueue.addResolvedEntityInsertAction(ActionQueue.java:291)
+	at org.hibernate.engine.spi.ActionQueue.addInsertAction(ActionQueue.java:272)
+	at org.hibernate.engine.spi.ActionQueue.addAction(ActionQueue.java:322)
+	at org.hibernate.event.internal.AbstractSaveEventListener.addInsertAction(AbstractSaveEventListener.java:386)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSaveOrReplicate(AbstractSaveEventListener.java:300)
+	at org.hibernate.event.internal.AbstractSaveEventListener.performSave(AbstractSaveEventListener.java:219)
+	at org.hibernate.event.internal.AbstractSaveEventListener.saveWithGeneratedId(AbstractSaveEventListener.java:134)
+	at org.hibernate.event.internal.DefaultPersistEventListener.entityIsTransient(DefaultPersistEventListener.java:175)
+	at org.hibernate.event.internal.DefaultPersistEventListener.persist(DefaultPersistEventListener.java:93)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:77)
+	at org.hibernate.event.internal.DefaultPersistEventListener.onPersist(DefaultPersistEventListener.java:54)
+	at org.hibernate.event.service.internal.EventListenerGroupImpl.fireEventOnEachListener(EventListenerGroupImpl.java:127)
+	at org.hibernate.internal.SessionImpl.firePersist(SessionImpl.java:754)
+	at org.hibernate.internal.SessionImpl.persist(SessionImpl.java:738)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
-	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
-	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
-	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
-	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
-	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
-	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
-	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
-	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at com.JobSchedulingNotification.JobSchedulingProject.filter.RequestIdFilter.doFilterInternal(RequestIdFilter.java:26)
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
-	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
-	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
-	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
-	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
-	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
-	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
-	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
-	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
-	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
-	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
-	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
-	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
-	at java.base/java.lang.Thread.run(Thread.java:842)
-2026-03-19 11:55:54 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:56:54 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:56:54 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 11:56:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 2 executed
-2026-03-19 11:56:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 11:57:10 [http-nio-8080-exec-8] INFO  c.J.J.controller.AuthController [REQ:1e5bcba7-e1ac-4181-9c4e-59a4f1f47199] - Login API called for email: 
-2026-03-19 11:57:10 [http-nio-8080-exec-8] ERROR c.J.J.controller.AuthController [REQ:1e5bcba7-e1ac-4181-9c4e-59a4f1f47199] - Login failed for emaill=
-java.lang.RuntimeException: Invalid Email
-	at com.JobSchedulingNotification.JobSchedulingProject.service.AuthService.lambda$login$1(AuthService.java:46)
-	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
-	at com.JobSchedulingNotification.JobSchedulingProject.service.AuthService.login(AuthService.java:46)
-	at com.JobSchedulingNotification.JobSchedulingProject.controller.AuthController.login(AuthController.java:44)
+	at org.springframework.orm.jpa.ExtendedEntityManagerCreator$ExtendedEntityManagerInvocationHandler.invoke(ExtendedEntityManagerCreator.java:364)
+	at jdk.proxy3/jdk.proxy3.$Proxy123.persist(Unknown Source)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
 	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
-	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:255)
-	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:188)
-	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118)
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:926)
-	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:831)
-	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87)
-	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089)
-	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979)
-	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014)
-	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914)
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590)
-	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885)
-	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658)
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:206)
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at com.JobSchedulingNotification.JobSchedulingProject.filter.RequestIdFilter.doFilterInternal(RequestIdFilter.java:26)
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201)
-	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
-	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:175)
-	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:150)
-	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167)
-	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90)
-	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:482)
-	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:115)
-	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93)
-	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74)
-	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
-	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:391)
-	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
-	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:896)
-	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1736)
-	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1191)
-	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:659)
-	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
-	at java.base/java.lang.Thread.run(Thread.java:842)
-2026-03-19 11:57:13 [Thread-5] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 11:57:13 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Shutdown initiated...
-2026-03-19 11:57:13 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Shutdown completed.
-2026-03-19 11:57:13 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 11:57:13 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 11:57:14 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 11:57:14 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 11:57:14 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 11:57:14 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 11:57:14 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 11:57:14 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 11:57:14 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-2 - Starting...
-2026-03-19 11:57:14 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@66403b8d
-2026-03-19 11:57:14 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-2 - Start completed.
-2026-03-19 11:57:14 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 11:57:14 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 11:57:14 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 0.999 seconds (process running for 213.831)
-2026-03-19 11:57:16 [Thread-7] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 11:57:16 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-2 - Shutdown initiated...
-2026-03-19 11:57:16 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-2 - Shutdown completed.
-2026-03-19 11:57:16 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 11:57:16 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 11:57:16 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 11:57:16 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 11:57:16 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 11:57:16 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 11:57:16 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 11:57:16 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 11:57:16 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-3 - Starting...
-2026-03-19 11:57:16 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@5a08cbd0
-2026-03-19 11:57:16 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-3 - Start completed.
-2026-03-19 11:57:16 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 11:57:16 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 11:57:16 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 0.843 seconds (process running for 216.164)
-2026-03-19 11:58:16 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 11:59:16 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:00:16 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:00:16 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 12:00:17 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 1 executed
-2026-03-19 12:00:17 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 12:00:17 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 12:00:18 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 2 executed
-2026-03-19 12:00:18 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 12:00:21 [Thread-11] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:00:21 [Thread-11] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-3 - Shutdown initiated...
-2026-03-19 12:00:21 [Thread-11] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-3 - Shutdown completed.
-2026-03-19 12:00:21 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:00:21 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:00:22 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:00:22 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:00:22 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:00:22 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:00:22 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:00:22 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:00:22 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-4 - Starting...
-2026-03-19 12:00:22 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-4 - Added connection com.mysql.cj.jdbc.ConnectionImpl@65a4e097
-2026-03-19 12:00:22 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-4 - Start completed.
-2026-03-19 12:00:22 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:00:23 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:00:23 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.4 seconds (process running for 402.328)
-2026-03-19 12:00:25 [Thread-15] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:00:25 [Thread-15] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-4 - Shutdown initiated...
-2026-03-19 12:00:25 [Thread-15] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-4 - Shutdown completed.
-2026-03-19 12:00:25 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:00:25 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:00:26 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:00:26 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:00:26 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:00:26 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:00:26 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:00:26 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:00:26 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-5 - Starting...
-2026-03-19 12:00:26 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-5 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2cbe6153
-2026-03-19 12:00:26 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-5 - Start completed.
-2026-03-19 12:00:26 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:00:26 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:00:26 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.037 seconds (process running for 405.981)
-2026-03-19 12:01:26 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:02:26 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:02:32 [Thread-19] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:02:32 [Thread-19] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-5 - Shutdown initiated...
-2026-03-19 12:02:32 [Thread-19] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-5 - Shutdown completed.
-2026-03-19 12:02:32 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:02:32 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:02:32 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:02:32 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:02:32 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:02:32 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:02:32 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:02:32 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:02:32 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-6 - Starting...
-2026-03-19 12:02:32 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-6 - Added connection com.mysql.cj.jdbc.ConnectionImpl@547956a8
-2026-03-19 12:02:32 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-6 - Start completed.
-2026-03-19 12:02:32 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:02:33 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:02:33 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 0.836 seconds (process running for 532.313)
-2026-03-19 12:02:34 [Thread-23] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:02:34 [Thread-23] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-6 - Shutdown initiated...
-2026-03-19 12:02:34 [Thread-23] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-6 - Shutdown completed.
-2026-03-19 12:02:34 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:02:34 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:02:34 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:02:34 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:02:34 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:02:34 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:02:34 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:02:34 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:02:34 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-7 - Starting...
-2026-03-19 12:02:34 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-7 - Added connection com.mysql.cj.jdbc.ConnectionImpl@3733dd5c
-2026-03-19 12:02:34 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-7 - Start completed.
-2026-03-19 12:02:35 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:02:35 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:02:35 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 0.705 seconds (process running for 534.497)
-2026-03-19 12:02:49 [Thread-27] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:02:49 [Thread-27] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-7 - Shutdown initiated...
-2026-03-19 12:02:49 [Thread-27] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-7 - Shutdown completed.
-2026-03-19 12:02:49 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:02:49 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:02:49 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:02:49 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:02:49 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:02:49 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:02:49 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:02:49 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:02:49 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-8 - Starting...
-2026-03-19 12:02:49 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-8 - Added connection com.mysql.cj.jdbc.ConnectionImpl@31447788
-2026-03-19 12:02:49 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-8 - Start completed.
-2026-03-19 12:02:49 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:02:50 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:02:50 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 0.933 seconds (process running for 549.378)
-2026-03-19 12:02:51 [Thread-31] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:02:51 [Thread-31] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-8 - Shutdown initiated...
-2026-03-19 12:02:51 [Thread-31] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-8 - Shutdown completed.
-2026-03-19 12:02:51 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:02:51 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:02:52 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:02:52 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:02:52 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:02:52 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:02:52 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:02:52 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:02:52 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-9 - Starting...
-2026-03-19 12:02:52 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-9 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6a3bcfed
-2026-03-19 12:02:52 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-9 - Start completed.
-2026-03-19 12:02:52 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:02:52 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:02:52 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 0.884 seconds (process running for 551.833)
-2026-03-19 12:03:18 [Thread-35] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:03:18 [Thread-35] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-9 - Shutdown initiated...
-2026-03-19 12:03:18 [Thread-35] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-9 - Shutdown completed.
-2026-03-19 12:03:18 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:03:18 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:03:19 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:03:19 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:03:19 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:03:19 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:03:19 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:03:19 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:03:19 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-10 - Starting...
-2026-03-19 12:03:19 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-10 - Added connection com.mysql.cj.jdbc.ConnectionImpl@59aacb93
-2026-03-19 12:03:19 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-10 - Start completed.
-2026-03-19 12:03:19 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:03:20 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:03:20 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.337 seconds (process running for 579.397)
-2026-03-19 12:03:20 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:03:21 [Thread-39] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:03:21 [Thread-39] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-10 - Shutdown initiated...
-2026-03-19 12:03:21 [Thread-39] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-10 - Shutdown completed.
-2026-03-19 12:03:21 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:03:21 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:03:22 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:03:22 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:03:22 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:03:22 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:03:22 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:03:22 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:03:22 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-11 - Starting...
-2026-03-19 12:03:22 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-11 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6e5cc1a6
-2026-03-19 12:03:22 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-11 - Start completed.
-2026-03-19 12:03:22 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:03:22 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:03:22 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.222 seconds (process running for 582.233)
-2026-03-19 12:03:58 [Thread-43] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:03:58 [Thread-43] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-11 - Shutdown initiated...
-2026-03-19 12:03:58 [Thread-43] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-11 - Shutdown completed.
-2026-03-19 12:03:58 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:03:58 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:03:59 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:03:59 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:03:59 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:03:59 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:03:59 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:03:59 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:03:59 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-12 - Starting...
-2026-03-19 12:03:59 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-12 - Added connection com.mysql.cj.jdbc.ConnectionImpl@15448260
-2026-03-19 12:03:59 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-12 - Start completed.
-2026-03-19 12:03:59 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:03:59 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:03:59 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.099 seconds (process running for 618.989)
-2026-03-19 12:03:59 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:04:10 [Thread-47] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:04:10 [Thread-47] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-12 - Shutdown initiated...
-2026-03-19 12:04:10 [Thread-47] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-12 - Shutdown completed.
-2026-03-19 12:04:10 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:04:10 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:04:11 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:04:11 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:04:11 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:04:11 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:04:11 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:04:11 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:04:11 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-13 - Starting...
-2026-03-19 12:04:11 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-13 - Added connection com.mysql.cj.jdbc.ConnectionImpl@68a96e8c
-2026-03-19 12:04:11 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-13 - Start completed.
-2026-03-19 12:04:11 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:04:11 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:04:11 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.117 seconds (process running for 630.937)
-2026-03-19 12:04:13 [Thread-51] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:04:13 [Thread-51] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-13 - Shutdown initiated...
-2026-03-19 12:04:13 [Thread-51] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-13 - Shutdown completed.
-2026-03-19 12:04:13 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:04:13 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:04:13 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:04:13 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:04:13 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:04:13 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:04:13 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:04:13 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:04:13 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-14 - Starting...
-2026-03-19 12:04:13 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-14 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7aeaf769
-2026-03-19 12:04:13 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-14 - Start completed.
-2026-03-19 12:04:14 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:04:14 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:04:14 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.157 seconds (process running for 633.669)
-2026-03-19 12:04:33 [Thread-55] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:04:33 [Thread-55] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-14 - Shutdown initiated...
-2026-03-19 12:04:33 [Thread-55] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-14 - Shutdown completed.
-2026-03-19 12:04:33 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:04:33 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:04:34 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:04:34 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:04:34 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:04:34 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:04:34 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:04:34 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:04:34 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-15 - Starting...
-2026-03-19 12:04:34 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-15 - Added connection com.mysql.cj.jdbc.ConnectionImpl@20187729
-2026-03-19 12:04:34 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-15 - Start completed.
-2026-03-19 12:04:34 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:04:34 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:04:34 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.318 seconds (process running for 654.154)
-2026-03-19 12:04:34 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:04:34 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 12:04:35 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 2 executed
-2026-03-19 12:04:35 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 12:04:36 [Thread-59] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:04:36 [Thread-59] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-15 - Shutdown initiated...
-2026-03-19 12:04:36 [Thread-59] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-15 - Shutdown completed.
-2026-03-19 12:04:36 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:04:36 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:04:37 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:04:37 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:04:37 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:04:37 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:04:37 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:04:37 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:04:37 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-16 - Starting...
-2026-03-19 12:04:37 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-16 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4fa28dc4
-2026-03-19 12:04:37 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-16 - Start completed.
-2026-03-19 12:04:38 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:04:38 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:04:38 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.986 seconds (process running for 657.783)
-2026-03-19 12:05:38 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:05:42 [Thread-63] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:05:42 [Thread-63] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-16 - Shutdown initiated...
-2026-03-19 12:05:42 [Thread-63] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-16 - Shutdown completed.
-2026-03-19 12:05:42 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:05:42 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:05:43 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:05:43 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:05:43 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:05:43 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:05:43 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:05:43 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:05:43 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-17 - Starting...
-2026-03-19 12:05:43 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-17 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1835e81a
-2026-03-19 12:05:43 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-17 - Start completed.
-2026-03-19 12:05:43 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:05:43 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:05:43 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 0.894 seconds (process running for 723.028)
-2026-03-19 12:05:45 [Thread-67] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:05:45 [Thread-67] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-17 - Shutdown initiated...
-2026-03-19 12:05:45 [Thread-67] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-17 - Shutdown completed.
-2026-03-19 12:05:45 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:05:45 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:05:46 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:05:46 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:05:46 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:05:46 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:05:46 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:05:46 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:05:46 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-18 - Starting...
-2026-03-19 12:05:46 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-18 - Added connection com.mysql.cj.jdbc.ConnectionImpl@668183a9
-2026-03-19 12:05:46 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-18 - Start completed.
-2026-03-19 12:05:46 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:05:46 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:05:46 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.041 seconds (process running for 726.086)
-2026-03-19 12:05:55 [Thread-71] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:05:55 [Thread-71] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-18 - Shutdown initiated...
-2026-03-19 12:05:55 [Thread-71] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-18 - Shutdown completed.
-2026-03-19 12:05:55 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:05:55 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:05:56 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:05:56 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:05:56 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:05:56 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:05:56 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:05:56 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:05:56 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-19 - Starting...
-2026-03-19 12:05:56 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-19 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2968557b
-2026-03-19 12:05:56 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-19 - Start completed.
-2026-03-19 12:05:56 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:05:57 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:05:57 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.241 seconds (process running for 736.309)
-2026-03-19 12:06:32 [Thread-75] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:06:32 [Thread-75] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-19 - Shutdown initiated...
-2026-03-19 12:06:32 [Thread-75] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-19 - Shutdown completed.
-2026-03-19 12:06:32 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:06:32 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:06:33 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:06:33 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:06:33 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:06:33 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:06:33 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:06:33 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:06:33 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-20 - Starting...
-2026-03-19 12:06:33 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-20 - Added connection com.mysql.cj.jdbc.ConnectionImpl@50c9238a
-2026-03-19 12:06:33 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-20 - Start completed.
-2026-03-19 12:06:33 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:06:33 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:06:33 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 0.987 seconds (process running for 772.882)
-2026-03-19 12:06:33 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:07:33 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:08:33 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:08:33 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 12:08:34 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 2 executed
-2026-03-19 12:08:34 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 12:09:33 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:10:18 [Thread-79] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:10:18 [Thread-79] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-20 - Shutdown initiated...
-2026-03-19 12:10:18 [Thread-79] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-20 - Shutdown completed.
-2026-03-19 12:10:18 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:10:18 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:10:18 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:10:18 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:10:18 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:10:18 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:10:18 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:10:18 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:10:18 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-21 - Starting...
-2026-03-19 12:10:19 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-21 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4b00700
-2026-03-19 12:10:19 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-21 - Start completed.
-2026-03-19 12:10:19 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:10:19 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:10:19 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 0.99 seconds (process running for 998.666)
-2026-03-19 12:10:19 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:10:19 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 12:10:20 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 1 executed
-2026-03-19 12:10:20 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 12:10:58 [Thread-83] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:10:58 [Thread-83] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-21 - Shutdown initiated...
-2026-03-19 12:10:58 [Thread-83] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-21 - Shutdown completed.
-2026-03-19 12:10:58 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:10:58 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:10:58 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:10:58 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:10:58 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:10:58 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:10:58 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:10:58 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:10:58 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-22 - Starting...
-2026-03-19 12:10:58 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-22 - Added connection com.mysql.cj.jdbc.ConnectionImpl@782beb8f
-2026-03-19 12:10:58 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-22 - Start completed.
-2026-03-19 12:10:58 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:10:59 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:10:59 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 0.899 seconds (process running for 1038.367)
-2026-03-19 12:10:59 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:11:00 [Thread-87] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:11:00 [Thread-87] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-22 - Shutdown initiated...
-2026-03-19 12:11:00 [Thread-87] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-22 - Shutdown completed.
-2026-03-19 12:11:00 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:11:00 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:11:01 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:11:01 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:11:01 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:11:01 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:11:01 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:11:01 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:11:01 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-23 - Starting...
-2026-03-19 12:11:01 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-23 - Added connection com.mysql.cj.jdbc.ConnectionImpl@d20e645
-2026-03-19 12:11:01 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-23 - Start completed.
-2026-03-19 12:11:01 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:11:01 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:11:01 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.024 seconds (process running for 1041.018)
-2026-03-19 12:12:01 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:12:01 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
-2026-03-19 12:12:02 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 2 executed
-2026-03-19 12:12:02 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
-2026-03-19 12:12:59 [Thread-91] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:13:00 [Thread-91] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-23 - Shutdown initiated...
-2026-03-19 12:13:00 [Thread-91] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-23 - Shutdown completed.
-2026-03-19 12:13:00 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:13:00 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:13:00 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:13:00 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:13:00 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:13:00 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:13:00 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:13:00 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:13:00 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-24 - Starting...
-2026-03-19 12:13:00 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-24 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4e56b687
-2026-03-19 12:13:00 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-24 - Start completed.
-2026-03-19 12:13:01 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:13:01 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:13:01 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.287 seconds (process running for 1160.736)
-2026-03-19 12:13:01 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:13:05 [Thread-95] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:13:05 [Thread-95] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-24 - Shutdown initiated...
-2026-03-19 12:13:05 [Thread-95] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-24 - Shutdown completed.
-2026-03-19 12:13:05 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:13:05 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:13:05 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:13:05 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:13:05 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:13:05 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:13:05 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:13:05 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:13:05 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-25 - Starting...
-2026-03-19 12:13:05 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-25 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1d6b2b34
-2026-03-19 12:13:05 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-25 - Start completed.
-2026-03-19 12:13:06 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:13:06 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:13:06 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.144 seconds (process running for 1165.612)
-2026-03-19 12:14:06 [Thread-99] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:14:06 [Thread-99] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-25 - Shutdown initiated...
-2026-03-19 12:14:06 [Thread-99] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-25 - Shutdown completed.
-2026-03-19 12:14:06 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:14:06 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:14:06 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:14:06 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:14:06 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:14:06 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:14:06 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:14:06 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:14:06 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-26 - Starting...
-2026-03-19 12:14:06 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-26 - Added connection com.mysql.cj.jdbc.ConnectionImpl@54969da6
-2026-03-19 12:14:06 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-26 - Start completed.
-2026-03-19 12:14:06 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:14:06 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:14:06 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 0.662 seconds (process running for 1226.157)
-2026-03-19 12:14:06 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
-2026-03-19 12:14:08 [Thread-103] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:14:08 [Thread-103] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-26 - Shutdown initiated...
-2026-03-19 12:14:08 [Thread-103] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-26 - Shutdown completed.
-2026-03-19 12:14:08 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 19880 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:14:08 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:14:08 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:14:08 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:14:08 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:14:08 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:14:08 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:14:08 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:14:08 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-27 - Starting...
-2026-03-19 12:14:08 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-27 - Added connection com.mysql.cj.jdbc.ConnectionImpl@640a9d30
-2026-03-19 12:14:08 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-27 - Start completed.
-2026-03-19 12:14:08 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:14:08 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:14:08 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 0.563 seconds (process running for 1228.258)
-2026-03-19 12:14:14 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-27 - Shutdown initiated...
-2026-03-19 12:14:14 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-27 - Shutdown completed.
-2026-03-19 12:14:16 [background-preinit] INFO  o.h.validator.internal.util.Version [REQ:] - HV000001: Hibernate Validator 8.0.1.Final
-2026-03-19 12:14:16 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 22884 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
-2026-03-19 12:14:16 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
-2026-03-19 12:14:20 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:14:20 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
-2026-03-19 12:14:20 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
-2026-03-19 12:14:20 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
-2026-03-19 12:14:20 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
-2026-03-19 12:14:20 [restartedMain] INFO  org.hibernate.Version [REQ:] - HHH000412: Hibernate ORM core version 6.4.4.Final
-2026-03-19 12:14:20 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
-2026-03-19 12:14:21 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Starting...
-2026-03-19 12:14:21 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4d60d11f
-2026-03-19 12:14:21 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Start completed.
-2026-03-19 12:14:23 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-03-19 12:14:25 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
-2026-03-19 12:14:25 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 9.633 seconds (process running for 10.311)
-2026-03-19 12:14:34 [http-nio-8080-exec-2] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-03-19 12:14:53 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Shutdown initiated...
-2026-03-19 12:14:53 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Shutdown completed.
+	at org.springframework.orm.jpa.SharedEntityManagerCreator$SharedEntityManagerInvocationHandler.invoke(SharedEntityManagerCreator.java:319)
+	at jdk.proxy3/jdk.proxy3.$Proxy123.persist(Unknown Source)
+	at org.springframework.data.jpa.repository.support.SimpleJpaRepository.save(SimpleJpaRepository.java:618)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:354)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker$RepositoryFragmentMethodInvoker.lambda$new$0(RepositoryMethodInvoker.java:277)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.doInvoke(RepositoryMethodInvoker.java:170)
+	at org.springframework.data.repository.core.support.RepositoryMethodInvoker.invoke(RepositoryMethodInvoker.java:158)
+	at org.springframework.data.repository.core.support.RepositoryComposition$RepositoryFragments.invoke(RepositoryComposition.java:516)
+	at org.springframework.data.repository.core.support.RepositoryComposition.invoke(RepositoryComposition.java:285)
+	at org.springframework.data.repository.core.support.RepositoryFactorySupport$ImplementationMethodExecutionInterceptor.invoke(RepositoryFactorySupport.java:628)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.doInvoke(QueryExecutorMethodInterceptor.java:168)
+	at org.springframework.data.repository.core.support.QueryExecutorMethodInterceptor.invoke(QueryExecutorMethodInterceptor.java:143)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.data.projection.DefaultMethodInvokingMethodInterceptor.invoke(DefaultMethodInvokingMethodInterceptor.java:70)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.transaction.interceptor.TransactionInterceptor$1.proceedWithInvocation(TransactionInterceptor.java:123)
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:392)
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119)
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184)
+	at org.springframework.dao.support.PersistenceExceptionTranslationInterceptor.invoke(PersistenceExceptionTranslationInterceptor.java:137)
+	... 63 common frames omitted
+Caused by: java.sql.SQLException: Field 'uuid' doesn't have a default value
+	at com.mysql.cj.jdbc.exceptions.SQLError.createSQLException(SQLError.java:130)
+	at com.mysql.cj.jdbc.exceptions.SQLExceptionsMapping.translateException(SQLExceptionsMapping.java:122)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeInternal(ClientPreparedStatement.java:912)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1054)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdateInternal(ClientPreparedStatement.java:1003)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeLargeUpdate(ClientPreparedStatement.java:1312)
+	at com.mysql.cj.jdbc.ClientPreparedStatement.executeUpdate(ClientPreparedStatement.java:988)
+	at com.zaxxer.hikari.pool.ProxyPreparedStatement.executeUpdate(ProxyPreparedStatement.java:61)
+	at com.zaxxer.hikari.pool.HikariProxyPreparedStatement.executeUpdate(HikariProxyPreparedStatement.java)
+	at org.hibernate.engine.jdbc.internal.ResultSetReturnImpl.executeUpdate(ResultSetReturnImpl.java:194)
+	... 119 common frames omitted
+2026-04-23 11:02:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:03:13 [http-nio-8080-exec-6] INFO  c.J.J.controller.AuthController [REQ:f6fdc8d4-5f73-4af1-bbcc-01b0e25244a0] - Login API called for email: admin@gmail.com
+2026-04-23 11:03:14 [http-nio-8080-exec-6] INFO  c.J.J.controller.AuthController [REQ:f6fdc8d4-5f73-4af1-bbcc-01b0e25244a0] - User login successful:email=admin@gmail.com, username=admin, userId=00000000-0000-0000-0000-000000000000
+2026-04-23 11:03:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:04:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:05:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:06:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:07:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:08:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:09:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:10:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:10:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 11:10:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 11:10:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 11:11:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:12:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:13:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:14:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:15:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:16:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:17:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:18:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:19:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:20:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:20:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 11:20:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 1 executed
+2026-04-23 11:20:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 11:20:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 11:20:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 11:20:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 11:21:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:22:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:23:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:24:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:25:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:26:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:27:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:28:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:29:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:30:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:30:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 11:31:26 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 11:31:26 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 11:31:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:32:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:33:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:34:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:35:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:36:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:37:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:43:54 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m648ms8µs700ns).
+2026-04-23 11:44:26 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:44:26 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 11:44:27 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 1 executed
+2026-04-23 11:44:27 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 11:44:27 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 11:44:28 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 11:44:28 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 11:45:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:46:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:47:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:48:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:49:54 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:50:51 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:50:51 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 11:50:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 11:50:57 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 11:51:48 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 11:52:45 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:01:06 [HikariPool-1 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=7m54s755ms139µs300ns).
+2026-04-23 12:01:07 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:01:07 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 12:01:08 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 1 executed
+2026-04-23 12:01:08 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 12:01:08 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 12:01:09 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 12:01:09 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 12:01:43 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:02:43 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:03:43 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:04:43 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:05:43 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:06:42 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:07:42 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:08:41 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:09:40 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:10:40 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:10:40 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 12:10:41 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 12:10:41 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 12:11:39 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:12:39 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:13:39 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:14:39 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:15:39 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:16:39 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:17:39 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:18:39 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:19:39 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:20:39 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:20:39 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 12:20:40 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 1 executed
+2026-04-23 12:20:40 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 12:20:40 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 12:20:41 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 12:20:41 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 12:20:48 [Thread-5] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
+2026-04-23 12:20:48 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Shutdown initiated...
+2026-04-23 12:20:48 [Thread-5] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-1 - Shutdown completed.
+2026-04-23 12:20:48 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 15340 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
+2026-04-23 12:20:48 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
+2026-04-23 12:20:49 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-23 12:20:49 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
+2026-04-23 12:20:49 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-23 12:20:49 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
+2026-04-23 12:20:49 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-23 12:20:49 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
+2026-04-23 12:20:49 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-2 - Starting...
+2026-04-23 12:20:49 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-2 - Added connection com.mysql.cj.jdbc.ConnectionImpl@59147de1
+2026-04-23 12:20:49 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-2 - Start completed.
+2026-04-23 12:20:50 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-23 12:20:50 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-23 12:20:50 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 2.39 seconds (process running for 4941.624)
+2026-04-23 12:20:53 [Thread-7] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Stopping ProtocolHandler ["http-nio-8080"]
+2026-04-23 12:20:53 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-2 - Shutdown initiated...
+2026-04-23 12:20:53 [Thread-7] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-2 - Shutdown completed.
+2026-04-23 12:20:53 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Starting JobSchedulingProjectApplication using Java 17.0.12 with PID 15340 (C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject\JobSchedulingProject\target\classes started by pulkit.bohra.in in C:\Users\pulkit.bohra.in\Desktop\JobSchedulingProject)
+2026-04-23 12:20:53 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - No active profile set, falling back to 1 default profile: "default"
+2026-04-23 12:20:54 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Initializing ProtocolHandler ["http-nio-8080"]
+2026-04-23 12:20:54 [restartedMain] INFO  o.a.catalina.core.StandardService [REQ:] - Starting service [Tomcat]
+2026-04-23 12:20:54 [restartedMain] INFO  o.a.catalina.core.StandardEngine [REQ:] - Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-04-23 12:20:54 [restartedMain] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] [REQ:] - Initializing Spring embedded WebApplicationContext
+2026-04-23 12:20:54 [restartedMain] INFO  o.h.jpa.internal.util.LogHelper [REQ:] - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-04-23 12:20:54 [restartedMain] INFO  o.h.c.i.RegionFactoryInitiator [REQ:] - HHH000026: Second-level cache disabled
+2026-04-23 12:20:54 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-3 - Starting...
+2026-04-23 12:20:54 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-3 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6e4dfdba
+2026-04-23 12:20:54 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource [REQ:] - HikariPool-3 - Start completed.
+2026-04-23 12:20:54 [restartedMain] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator [REQ:] - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-23 12:20:55 [restartedMain] INFO  o.a.coyote.http11.Http11NioProtocol [REQ:] - Starting ProtocolHandler ["http-nio-8080"]
+2026-04-23 12:20:55 [restartedMain] INFO  c.J.J.JobSchedulingProjectApplication [REQ:] - Started JobSchedulingProjectApplication in 1.72 seconds (process running for 4946.057)
+2026-04-23 12:21:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:22:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:23:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:24:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:25:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:26:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:27:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:28:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:29:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:30:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:30:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 12:30:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 12:30:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 12:31:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:32:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:33:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:34:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:35:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:36:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:37:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:38:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:39:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:40:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:40:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 12:40:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 1 executed
+2026-04-23 12:40:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 12:40:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 12:40:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 12:40:56 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 12:41:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:42:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:43:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:51:28 [HikariPool-3 housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool [REQ:] - HikariPool-3 - Thread starvation or clock leap detected (housekeeper delta=7m3s761ms745µs600ns).
+2026-04-23 12:51:28 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:51:28 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Webhook URL: https://chat.googleapis.com/v1/spaces/AAQAwBis3lE/messages?key=AIzaSyDdI0hCZtE6vySjMm-WEfRq3CPzqKqqsHI&token=R9AoxRqZ-taUFkSAQpK_3O7ekgNVGLmIaRgX4KDMqqQ
+2026-04-23 12:51:30 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Job 4 executed
+2026-04-23 12:51:30 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Completed
+2026-04-23 12:52:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:53:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:54:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started
+2026-04-23 12:55:55 [scheduling-1] INFO  c.J.J.service.JobScanner [REQ:] - Cron Job Started

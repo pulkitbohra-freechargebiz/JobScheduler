@@ -1,6 +1,5 @@
 package com.JobSchedulingNotification.JobSchedulingProject.config;
 
-
 import com.JobSchedulingNotification.JobSchedulingProject.constants.RoleConstants;
 import com.JobSchedulingNotification.JobSchedulingProject.entity.Role;
 import com.JobSchedulingNotification.JobSchedulingProject.entity.User;
@@ -32,6 +31,7 @@ public class DataInitializer implements CommandLineRunner {
                 "GET:/api/jobs",
                 "DELETE:/api/jobs",
                 "PUT:/api/jobs"
+
         );
 
         List<String> managerAllowed = List.of(
@@ -44,11 +44,9 @@ public class DataInitializer implements CommandLineRunner {
         List<String> userAllowed = List.of(
                 "GET:/api/jobs"
         );
+
         Role adminRole = roleRepository.findByName(RoleConstants.Admin).orElseGet(() -> roleRepository.save(new Role(null, RoleConstants.Admin,adminAllowed,null)));
-
         Role managerRole = roleRepository.findByName(RoleConstants.Manager).orElseGet(() -> roleRepository.save(new Role(null, RoleConstants.Manager,managerAllowed,null)));
-
-
         Role userRole = roleRepository.findByName(RoleConstants.Basic_User).orElseGet(() -> roleRepository.save(new Role(null, RoleConstants.Basic_User,userAllowed,null)));
 
         adminRole.buildPermissionMap();
@@ -56,13 +54,13 @@ public class DataInitializer implements CommandLineRunner {
         userRole.buildPermissionMap();
 
         if (userRepository.findByUsername("admin").isEmpty()) {
-
             User admin = new User();
+
             admin.setEmail("admin@gmail.com");
             admin.setUsername("admin");
             admin.setPassword(encoder.encode("admin123"));
             admin.setRole(adminRole);
-            admin.setUuid(UUID.randomUUID());
+            admin.setUserId(UUID.randomUUID());
             admin.setActive(true);
 
             userRepository.save(admin);

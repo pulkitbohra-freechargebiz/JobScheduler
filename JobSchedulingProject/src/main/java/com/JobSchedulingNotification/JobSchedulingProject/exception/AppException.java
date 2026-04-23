@@ -4,7 +4,6 @@ import lombok.Getter;
 
 @Getter
 public class AppException extends RuntimeException{
-
     private final String errorCode;
     private final int status;
 
@@ -13,6 +12,4 @@ public class AppException extends RuntimeException{
         this.errorCode = errorCode;
         this.status = status;
     }
-
-
 }

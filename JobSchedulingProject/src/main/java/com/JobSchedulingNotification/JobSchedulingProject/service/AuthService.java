@@ -12,14 +12,15 @@ import com.JobSchedulingNotification.JobSchedulingProject.exception.AppException
 import com.JobSchedulingNotification.JobSchedulingProject.repository.RoleRepository;
 import com.JobSchedulingNotification.JobSchedulingProject.repository.UserRepository;
 import com.JobSchedulingNotification.JobSchedulingProject.security.JwtTokenProvider;
+
 import lombok.RequiredArgsConstructor;
+
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Service;
 
 @Service
 @RequiredArgsConstructor
 public class AuthService {
-
     private final UserRepository userRepository;
     private final RoleRepository roleRepository;
     private final JwtTokenProvider jwtTokenProvider;
@@ -31,15 +32,11 @@ public class AuthService {
         User user = new User();
         user.setEmail(request.getEmail());
         user.setUsername(request.getUsername());
-
         user.setPassword(encoder.encode(request.getPassword()));
-
         user.setRole(role);
-
         userRepository.save(user);
 
-        return new RegisterResponse("User registered successfully", user.getUsername(), user.getUuid(),user.getEmail());
-
+        return new RegisterResponse("User registered successfully", user.getUsername(), user.getUserId(),user.getEmail());
     }
 
     public LoginResponse login(LoginRequest request){
@@ -49,14 +46,13 @@ public class AuthService {
             throw new AppException(ErrorCodes.INVALID_CREDENTIALS_CODE,ErrorCodes.INVALID_CREDENTIALS_MSG,401);
         }
 
-        String token=jwtTokenProvider.generateToken(String.valueOf(user.getUuid()), user.getRole().getName());
+        String token=jwtTokenProvider.generateToken(String.valueOf(user.getUserId()), user.getRole().getName());
         LoginResponse response = new LoginResponse();
         response.setToken(token);
         response.setUsername(user.getUsername());
-        response.setUuid(user.getUuid());
+        response.setUserID(user.getUserId());
         response.setEmail(user.getEmail());
+
         return response;
     }
-
-
 }

@@ -14,6 +14,6 @@ import java.util.UUID;
 public class RegisterResponse {
     private String message;
     private String username;
-    private UUID uuid;
+    private UUID userId;
     private String email;
 }

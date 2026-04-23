@@ -1,11 +1,13 @@
 package com.JobSchedulingNotification.JobSchedulingProject.interceptor;
 
-import com.JobSchedulingNotification.JobSchedulingProject.constants.RoleConstants;
 import com.JobSchedulingNotification.JobSchedulingProject.entity.Role;
 import com.JobSchedulingNotification.JobSchedulingProject.entity.User;
+
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
+
 import lombok.RequiredArgsConstructor;
+
 import org.springframework.stereotype.Component;
 import org.springframework.web.servlet.HandlerInterceptor;
 

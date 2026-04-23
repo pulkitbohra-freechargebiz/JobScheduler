@@ -1,7 +1,6 @@
 package com.JobSchedulingNotification.JobSchedulingProject.constants;
 
 public class JobStatus {
-
     public static final String Pending="Pending";
     public static final String Success="Success";
     public static final String Failed="Failed";

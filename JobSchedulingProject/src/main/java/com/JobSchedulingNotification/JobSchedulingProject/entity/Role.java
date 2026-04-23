@@ -13,14 +13,12 @@ import java.util.Map;
 import java.util.stream.Collectors;
 
 @Entity
-
 @Table(name = "role")
 @Getter
 @Setter
 @AllArgsConstructor
 @NoArgsConstructor
 public class Role {
-
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
@@ -36,13 +34,10 @@ public class Role {
     private Map<String, List<String>> apiPermissionMap;
 
     public void buildPermissionMap(){
-
         if(allowedApis==null){
             apiPermissionMap= new HashMap<>();
             return;
         }
-
         apiPermissionMap=allowedApis.stream().map(api->api.split(":",2)).collect(Collectors.groupingBy(arr->arr[0], Collectors.mapping(arr->arr[1],Collectors.toList())));
     }
-
 }

@@ -11,11 +11,7 @@ import org.springframework.scheduling.annotation.EnableScheduling;
 @EnableScheduling
 @EnableSchedulerLock(defaultLockAtMostFor ="10m")
 public class JobSchedulingProjectApplication {
-
 	public static void main(String[] args) {
 		SpringApplication.run(JobSchedulingProjectApplication.class, args);
-
-
 	}
-
 }

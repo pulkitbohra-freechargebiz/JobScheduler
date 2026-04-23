@@ -1,6 +1,7 @@
 package com.JobSchedulingNotification.JobSchedulingProject.exception;
 
 import com.JobSchedulingNotification.JobSchedulingProject.constants.ErrorCodes;
+
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.MethodArgumentNotValidException;
@@ -8,15 +9,12 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 import java.time.LocalDateTime;
-import java.util.HashMap;
 import java.util.List;
-import java.util.Map;
 
 @RestControllerAdvice
 public class GlobalExceptionHandler {
     @ExceptionHandler(AppException.class)
     public ResponseEntity<ErrorResponse> handleAppException(AppException ex) {
-
         ErrorResponse error = new ErrorResponse(
                 LocalDateTime.now(),
                 ex.getErrorCode(),
@@ -29,7 +27,6 @@ public class GlobalExceptionHandler {
 
     @ExceptionHandler(MethodArgumentNotValidException.class)
     public ResponseEntity<ValidationErrorResponse> handleValidationException(MethodArgumentNotValidException ex) {
-
         List<FieldError> errors = ex.getBindingResult()
                 .getFieldErrors()
                 .stream()
@@ -50,10 +47,8 @@ public class GlobalExceptionHandler {
         return new ResponseEntity<>(response, HttpStatus.BAD_REQUEST);
     }
 
-
     @ExceptionHandler(Exception.class)
     public ResponseEntity<ErrorResponse> handleGeneralException(Exception ex) {
-
         ErrorResponse error = new ErrorResponse(
                 LocalDateTime.now(),
                 "ERR500",

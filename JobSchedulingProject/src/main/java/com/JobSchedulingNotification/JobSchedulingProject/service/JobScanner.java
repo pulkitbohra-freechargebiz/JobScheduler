@@ -1,15 +1,17 @@
 package com.JobSchedulingNotification.JobSchedulingProject.service;
 
-
 import com.JobSchedulingNotification.JobSchedulingProject.constants.JobStatus;
 import com.JobSchedulingNotification.JobSchedulingProject.entity.Job;
 import com.JobSchedulingNotification.JobSchedulingProject.entity.JobExecutionHistory;
 import com.JobSchedulingNotification.JobSchedulingProject.repository.JobExecutionHistoryRepository;
 import com.JobSchedulingNotification.JobSchedulingProject.repository.JobRepository;
 import com.JobSchedulingNotification.JobSchedulingProject.util.CronUtils;
+
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
+
 import net.javacrumbs.shedlock.spring.annotation.SchedulerLock;
+
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 
@@ -46,14 +48,11 @@ public class JobScanner {
 
                 job.setStatus(JobStatus.Success);
                 job.setRetryCount(0);
-
                 job.setNextRunTime(cronUtils.getExecutionTime(job.getCronExpression()));
 
                 log.info("Job {} executed", job.getId());
             }
             catch (Exception e){
-
-
                 history.setResponse(e.getMessage());
                 log.error("Job {} failed", job.getId(), e);
 
@@ -73,13 +72,9 @@ public class JobScanner {
 
             jobExecutionHistoryRepository.save(history);
 
-
-
             jobRepository.save(job);
 
             log.info("Cron Job Completed");
         }
     }
-
-
 }

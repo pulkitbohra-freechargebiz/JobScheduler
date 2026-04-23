@@ -6,10 +6,12 @@ import com.JobSchedulingNotification.JobSchedulingProject.dto.response.LoginResp
 import com.JobSchedulingNotification.JobSchedulingProject.dto.response.RegisterResponse;
 import com.JobSchedulingNotification.JobSchedulingProject.service.AuthService;
 import com.JobSchedulingNotification.JobSchedulingProject.service.WebHookService;
+
 import jakarta.validation.Valid;
+
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.springframework.beans.factory.annotation.Autowired;
+
 import org.springframework.stereotype.Component;
 import org.springframework.web.bind.annotation.*;
 
@@ -21,7 +23,6 @@ import org.springframework.web.bind.annotation.*;
 public class AuthController {
 
     private final AuthService authService;
-
     private final WebHookService webHookService;
 
     @PostMapping("/register")
@@ -30,7 +31,7 @@ public class AuthController {
 
         try {
             RegisterResponse response = authService.register(request);
-            log.info("User registered successfully: email={}, username={}, userId={}", response.getEmail(), response.getUsername(), response.getUuid());return response;
+            log.info("User registered successfully: email={}, username={}, userId={}", response.getEmail(), response.getUsername(), response.getUserId());return response;
         } catch (Exception ex) {
             log.error("Error while registering user: username={}", request.getUsername(), ex);
             throw ex;
@@ -43,7 +44,7 @@ public class AuthController {
 
         try {
             LoginResponse response = authService.login(request);
-            log.info("User login successful:email={}, username={}, userId={}", response.getEmail(),response.getUsername(), response.getUuid());return response;
+            log.info("User login successful:email={}, username={}, userId={}", response.getEmail(),response.getUsername(), response.getUserID());return response;
         } catch (Exception ex) {
             log.error("Login failed for emaill={}", request.getEmail(), ex);
             throw ex;

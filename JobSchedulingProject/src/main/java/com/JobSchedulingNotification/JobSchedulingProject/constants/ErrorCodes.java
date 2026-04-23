@@ -34,8 +34,8 @@ public class ErrorCodes {
     public static final String NEXT_RUN_NOT_FOUND_CODE = "ERR011";
     public static final String NEXT_RUN_NOT_FOUND_MSG = "Next run time not scheduled";
 
-    public static final String INVALID_UUID_CODE = "ERR012";
-    public static final String INVALID_UUID_MSG = "UUID not found";
+    public static final String INVALID_UserId_CODE = "ERR012";
+    public static final String INVALID_UserId_MSG = "UserId not found";
 
     public static final String ROLE_MISSING_CODE = "ERR013";
     public static final String ROLE_MISSING_MSG = "Role not found";
