@@ -7,6 +7,7 @@ import com.JobSchedulingNotification.JobSchedulingProject.service.JobService;
 
 import jakarta.servlet.http.HttpServletRequest;
 
+import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 
 import org.springframework.web.bind.annotation.*;
@@ -22,7 +23,7 @@ public class JobController {
     private final JobService jobService;
 
     @PostMapping
-    public Job createJobs(@RequestBody JobRequest request, HttpServletRequest httpRequest){
+    public Job createJobs(@Valid @RequestBody JobRequest request, HttpServletRequest httpRequest){
         return jobService.createJob(request.getName(), request.getCronExpression(), request.getWebHookUrl());
     }
 

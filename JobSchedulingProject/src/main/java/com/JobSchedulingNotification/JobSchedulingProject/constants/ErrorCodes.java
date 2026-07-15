@@ -42,4 +42,11 @@ public class ErrorCodes {
 
     public static final String VALIDATION_ERROR_CODE = "ERR400";
     public static final String VALIDATION_ERROR_MSG = "Validation failed";
+
+    public static final String PASSWORD_LENGTH_CODE = "ERR014";
+    public static final String PASSWORD_LENGTH_MSG = "Password ,ust be of minimum 8 characters";
+
+    public static final String BLANK_FIELD_CODE = "ERR015";
+    public static final String BLANK_FIELD_MSG = "There is a Blank Field ";
+
 }

@@ -12,10 +12,10 @@ import lombok.Setter;
 @AllArgsConstructor
 @NoArgsConstructor
 public class LoginRequest {
-    @NotBlank(message="Email is requried")
+    @NotBlank(message=" is requried")
     @Email(message="Invalid email format")
     private String email;
 
-    @NotBlank(message="Password required")
+    @NotBlank(message=" required")
     private String password;
 }

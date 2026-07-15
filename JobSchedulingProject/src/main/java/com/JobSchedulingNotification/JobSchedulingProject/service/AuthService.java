@@ -27,16 +27,27 @@ public class AuthService {
     private final BCryptPasswordEncoder encoder = new BCryptPasswordEncoder();
     String man=RoleConstants.Manager;
     public RegisterResponse register(RegisterRequest request){
-        Role role=roleRepository.findByName(RoleConstants.Basic_User).orElseThrow(()-> new AppException(ErrorCodes.ROLE_MISSING_CODE,ErrorCodes.ROLE_MISSING_MSG,404));
+
+        if (userRepository.findByEmail(request.getEmail()).isPresent()) {
+            throw new AppException(ErrorCodes.EMAIL_ALREADY_EXISTS_CODE, ErrorCodes.EMAIL_ALREADY_EXISTS_MSG, 400);
+        }
+
+        if (userRepository.findByUsername(request.getUsername()).isPresent()) {
+            throw new AppException(ErrorCodes.VALIDATION_ERROR_CODE, "Username already exists", 400);
+        }
+
+        Role role = roleRepository.findByName(RoleConstants.Basic_User)
+                .orElseThrow(()-> new AppException(ErrorCodes.ROLE_MISSING_CODE, ErrorCodes.ROLE_MISSING_MSG, 404));
 
         User user = new User();
         user.setEmail(request.getEmail());
         user.setUsername(request.getUsername());
         user.setPassword(encoder.encode(request.getPassword()));
         user.setRole(role);
+
         userRepository.save(user);
 
-        return new RegisterResponse("User registered successfully", user.getUsername(), user.getUserId(),user.getEmail());
+        return new RegisterResponse("User registered successfully", user.getUsername(), user.getUserId(), user.getEmail());
     }
 
     public LoginResponse login(LoginRequest request){

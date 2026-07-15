@@ -21,6 +21,11 @@ public class UserService {
     private final RoleRepository roleRepository;
 
     public String upgradeRole(UUID userId, String rolename){
+        if (rolename.equalsIgnoreCase("admin")) {
+            throw new AppException(ErrorCodes.ADMIN_ROLE_CHANGE_NOT_ALLOWED_CODE,
+                    ErrorCodes.ADMIN_ROLE_CHANGE_NOT_ALLOWED_MSG, 403);
+        }
+
         User user=userRepository.findByUserId(userId).orElseThrow(()->new AppException(ErrorCodes.INVALID_UserId_CODE,ErrorCodes.INVALID_UserId_MSG,404));
 
         Role role=roleRepository.findByName(rolename.toUpperCase()).orElseThrow(()->new AppException(ErrorCodes.ROLE_NOT_FOUND_CODE,ErrorCodes.ROLE_NOT_FOUND_MSG,401));

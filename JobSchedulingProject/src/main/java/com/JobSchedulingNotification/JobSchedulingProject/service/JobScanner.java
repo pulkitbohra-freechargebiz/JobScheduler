@@ -12,11 +12,13 @@ import lombok.extern.slf4j.Slf4j;
 
 import net.javacrumbs.shedlock.spring.annotation.SchedulerLock;
 
+import org.slf4j.MDC;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Service;
 
 import java.time.LocalDateTime;
 import java.util.List;
+import java.util.UUID;
 
 @Service
 @RequiredArgsConstructor
@@ -28,53 +30,70 @@ public class JobScanner {
     private final WebHookService webHookService;
     private final CronUtils cronUtils;
 
+    private static final String REQUEST_ID_KEY = "requestId";
+
     @Scheduled(fixedRate = 60000)
-    @SchedulerLock(name = "JobScannerLock",lockAtMostFor = "5m", lockAtLeastFor = "30s")
+    //@SchedulerLock(name = "JobScannerLock",lockAtMostFor = "5m", lockAtLeastFor = "30s")
     public void scanAndExecute(){
-        log.info("Cron Job Started");
+        String cronTraceId = "CRON-" + UUID.randomUUID().toString().substring(0, 8);
+        MDC.put(REQUEST_ID_KEY, cronTraceId);
 
-        List<Job> jobs= jobRepository.findByActiveTrueAndNextRunTimeLessThanEqual(LocalDateTime.now());
+        try {
+            //log.info("Cron Job Started");
 
-        for(Job job: jobs){
-            log.info("Webhook URL: {}", job.getWebHookUrl());
-            JobExecutionHistory history= new JobExecutionHistory();
-            history.setJobId(job.getId());
-            history.setExectuedAt(LocalDateTime.now());
+            LocalDateTime now = LocalDateTime.now();
+            List<Job> jobs = jobRepository.findDueJobs(now);
 
-            try{
-                webHookService.send(job.getWebHookUrl(),"Job Triggered "+job.getName());
-                history.setStatus(JobStatus.Success);
-                history.setResponse("Notification Send");
+            for (Job job : jobs) {
+                int claimed = jobRepository.claimJob(job.getId(), now);
 
-                job.setStatus(JobStatus.Success);
-                job.setRetryCount(0);
-                job.setNextRunTime(cronUtils.getExecutionTime(job.getCronExpression()));
-
-                log.info("Job {} executed", job.getId());
-            }
-            catch (Exception e){
-                history.setResponse(e.getMessage());
-                log.error("Job {} failed", job.getId(), e);
-
-                if(job.getRetryCount()<job.getMaxRetries()){
-                    history.setStatus(JobStatus.Retry_Scheduled);
-                    job.setStatus(JobStatus.Retry_Scheduled);
-                    job.setRetryCount(job.getRetryCount()+1);
-                    job.setNextRunTime(LocalDateTime.now().plusMinutes(2L *job.getRetryCount()));
+                if (claimed == 0) {
+                    log.info("Job {} was claimed by another server. Skipping.", job.getId());
+                    continue;
                 }
 
-                else{
-                    history.setStatus(JobStatus.Failed);
-                    job.setStatus(JobStatus.Failed);
-                    job.setActive(false);
+
+                log.info("Successfully claimed Job {}. Executing webhook: {}", job.getId(), job.getWebHookUrl());
+
+                JobExecutionHistory history = new JobExecutionHistory();
+                history.setJobId(job.getId());
+                history.setExectuedAt(LocalDateTime.now());
+
+                try {
+                    log.info("PAUSING FOR 15 SECONDS - GO CHECK YOUR DATABASE NOW!");
+                    Thread.sleep(15000);
+
+                    webHookService.send(job.getWebHookUrl(), "Job Triggered " + job.getName());
+
+                    history.setStatus(JobStatus.Success);
+                    history.setResponse("Notification Sent");
+
+                    job.setStatus(JobStatus.Success);
+                    job.setRetryCount(0);
+                    job.setNextRunTime(cronUtils.getExecutionTime(job.getCronExpression()));
+
+                } catch (Exception e) {
+                    history.setResponse(e.getMessage());
+                    log.error("Job {} failed", job.getId(), e);
+
+                    if (job.getRetryCount() < job.getMaxRetries()) {
+                        history.setStatus(JobStatus.Retry_Scheduled);
+                        job.setStatus(JobStatus.Retry_Scheduled);
+                        job.setRetryCount(job.getRetryCount() + 1);
+                        job.setNextRunTime(LocalDateTime.now().plusMinutes(2L * job.getRetryCount()));
+                    } else {
+                        history.setStatus(JobStatus.Failed);
+                        job.setStatus(JobStatus.Failed);
+                        job.setActive(false);
+                    }
                 }
+
+                jobExecutionHistoryRepository.save(history);
+                jobRepository.save(job);
             }
 
-            jobExecutionHistoryRepository.save(history);
-
-            jobRepository.save(job);
-
-            log.info("Cron Job Completed");
+        } finally {
+            MDC.remove(REQUEST_ID_KEY);
         }
     }
 }
